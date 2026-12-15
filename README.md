@@ -14,6 +14,11 @@ bloatware) without deleting anything, fully reversible.
 <img width="1501" height="938" alt="file-51768aad5a2f5b57f4580095c218136b" src="https://github.com/user-attachments/assets/2af07711-4fd0-47ff-8f31-f3a10afdad72" />
 
 
+> **Other models:** a full start-to-finish guide and checklist for the
+> **LG 49UN711C0ZB (webOS 5, 2020)**, covering picture settings, privacy, root
+> status and adapting this repo, is in [`docs/`](docs/49UN711C0ZB-guide.md)
+> ([checklist](docs/49UN711C0ZB-checklist.md)).
+
 ## How it works
 
 1. **Root the TV.** This repo doesn't root anything itself - use
