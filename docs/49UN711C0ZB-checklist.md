@@ -5,7 +5,7 @@ Work top to bottom. Each item points to a section of
 🟢 reversible · 🟡 Dev Mode · 🔴 root / no way back on firmware
 
 ## Phase 0: Freeze (do first, about 5 min)
-- [ ] Note the software version and webOS version: `General → About this TV` (§0): `________`
+- [x] Note the software version: `General → About this TV` (§0): **`04.64.00`** (May 2026, webOS 5) → SlopBro route (§4.0)
 - [ ] Untick **Allow Automatic Updates** (§0) 🔴-critical
 - [ ] Optional: DNS-block `snu.lge.com` (§0)
 - [ ] Look up the model and firmware on <https://cani.rootmy.tv/> (§4)
@@ -48,7 +48,7 @@ Pick one: **4A (root)** or **4B (Dev Mode, no root)**.
 - [ ] Homebrew Channel present after reboot (§4.1)
 - [ ] HBC settings: SSH On, key added, Telnet Off, init.d On, Block updates On (§4.2)
 - [ ] `ssh root@<TV_IP>` works with the key (§4.2)
-- [ ] If SlopBro fails and the firmware is old, try faultmanager or dejavuln (§4); otherwise go to 4B
+- [ ] If SlopBro fails, go to 4B (faultmanager/dejavuln are patched on `04.64.00`, §4.0)
 
 ### 4B: Developer Mode (no root) 🟡
 - [ ] LG developer account plus the Developer Mode app; Dev Mode On, Key Server On (§6)

@@ -145,7 +145,7 @@ Root (§5) goes further and disables the ad/ACR apps themselves.
 
 | Method | Needs | Status on webOS 5 |
 |---|---|---|
-| [**SlopBro**](https://github.com/throwaway96/slopbro) (jsserver) | A PC with Python 3.8+ on the same LAN | **Works on webOS 4–9**, and only webOS 10/11 firmware from about Oct 2026 is fixed. **Best bet for this TV.** A failed attempt does no harm. |
+| [**SlopBro**](https://github.com/throwaway96/slopbro) (jsserver) | A PC with Python 3.8+ on the same LAN | **Works on webOS 4–9**, and only webOS 10/11 firmware from about Oct 2026 is fixed. **The route for `04.64.00` (§4.0).** A failed attempt does no harm. |
 | [faultmanager-autoroot](https://github.com/throwaway96/faultmanager-autoroot) | Developer Mode + SSH | Latest webOS 5/6/7/9 firmware was **"essentially all patched" by 2025-08-24**. Works only if your firmware is old. |
 | [dejavuln-autoroot](https://github.com/throwaway96/dejavuln-autoroot) | A USB stick | Recent webOS 5+ firmware is mostly patched. Works only on old firmware. |
 | RootMyTV / crashd / WTA | — | Patched (2022 / Apr 2024 / recent). Ignore. |
@@ -153,6 +153,26 @@ Root (§5) goes further and disables the ad/ACR apps themselves.
 
 Always check your exact model and firmware on
 [CanI.RootMy.TV](https://cani.rootmy.tv/) first.
+
+### 4.0 This TV: firmware `04.64.00` → use SlopBro
+
+- `04.64.00` came out on **2026-05-13**. It's the newest webOS 5 build for
+  the 2020 UN7x platform: LG's support page for the sister model
+  43UN7300PDC lists it as the latest, after `04.63.25` from 2025-09-16.
+- **faultmanager and DejaVuln are out.** By 2025-08-24 the latest webOS 5
+  firmware was "essentially all patched", and this build is newer than that.
+  Don't bother with Developer Mode + faultmanager, or the USB DejaVuln trick.
+- **SlopBro should work.** LG's real jsserver fix shipped only to webOS 10/11
+  firmware, around 2026-10-10. `04.64.00` came out five months before that,
+  and SlopBro already works around LG's earlier, incomplete patch.
+- SlopBro launches through one of these stock apps: `adoverlayex`,
+  `adoverlay`, `acroverlay` or `tinybrowser`. **Don't mask or remove these
+  before rooting.**
+- **Pass `--webos-version 5` explicitly.** SlopBro's auto-detect reads the
+  *firmware* major version (`04`), not the webOS version. That still picks
+  usable apps here, but forcing 5 is cleaner.
+- Not seen working on this exact model by anyone yet. A failed attempt is
+  harmless. If it fails, the fallback is Developer Mode (§6).
 
 ### 4.1 Root with SlopBro
 
